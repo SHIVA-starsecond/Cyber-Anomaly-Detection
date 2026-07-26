@@ -1,0 +1,274 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+enum OrganizationStatus {
+  ACTIVE
+  SUSPENDED
+  DELETED
+}
+
+enum AlertStatus {
+  OPEN
+  ACKNOWLEDGED
+  INVESTIGATING
+  RESOLVED
+  FALSE_POSITIVE
+  CLOSED
+}
+
+enum RiskSeverity {
+  LOW
+  MEDIUM
+  HIGH
+  CRITICAL
+}
+
+model Organization {
+  id           String             @id @default(uuid())
+  name         String
+  slug         String             @unique
+  status       OrganizationStatus @default(ACTIVE)
+  subscription String             @default("ENTERPRISE")
+  createdAt    DateTime           @default(now())
+  updatedAt    DateTime           @updatedAt
+
+  departments  Department[]
+  teams        Team[]
+  users        User[]
+  roles        Role[]
+  devices      Device[]
+  alertRules   AlertRule[]
+  alerts       Alert[]
+  auditLogs    AuditLog[]
+
+  @@map("organizations")
+}
+
+model Department {
+  id             String       @id @default(uuid())
+  organizationId String
+  name           String
+  description    String?
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  teams          Team[]
+
+  @@index([organizationId])
+  @@map("departments")
+}
+
+model Team {
+  id             String       @id @default(uuid())
+  organizationId String
+  departmentId   String
+  name           String
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  department     Department   @relation(fields: [departmentId], references: [id], onDelete: Cascade)
+  users          User[]
+
+  @@index([organizationId])
+  @@index([departmentId])
+  @@map("teams")
+}
+
+model Role {
+  id              String           @id @default(uuid())
+  organizationId  String?
+  name            String
+  description     String?
+  isSystemDefault Boolean          @default(false)
+  createdAt       DateTime         @default(now())
+
+  organization    Organization?    @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  permissions     RolePermission[]
+  userRoles       UserRole[]
+
+  @@unique([organizationId, name])
+  @@map("roles")
+}
+
+model Permission {
+  id          String           @id @default(uuid())
+  action      String
+  resource    String
+  description String?
+
+  roles       RolePermission[]
+
+  @@unique([action, resource])
+  @@map("permissions")
+}
+
+model RolePermission {
+  roleId       String
+  permissionId String
+
+  role         Role       @relation(fields: [roleId], references: [id], onDelete: Cascade)
+  permission   Permission @relation(fields: [permissionId], references: [id], onDelete: Cascade)
+
+  @@id([roleId, permissionId])
+  @@map("role_permissions")
+}
+
+model User {
+  id             String        @id @default(uuid())
+  organizationId String
+  teamId         String?
+  email          String        @unique
+  passwordHash   String
+  firstName      String        @default("SOC")
+  lastName       String        @default("User")
+  role           String        @default("SOC_ANALYST")
+  isActive       Boolean       @default(true)
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+
+  organization   Organization  @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  team           Team?         @relation(fields: [teamId], references: [id])
+  userRoles      UserRole[]
+  devices        Device[]
+  alerts         Alert[]
+  refreshTokens  RefreshToken[]
+
+  @@index([organizationId])
+  @@map("users")
+}
+
+model UserRole {
+  userId String
+  roleId String
+
+  user   User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  role   Role @relation(fields: [roleId], references: [id], onDelete: Cascade)
+
+  @@id([userId, roleId])
+  @@map("user_roles")
+}
+
+model RefreshToken {
+  id        String   @id @default(uuid())
+  userId    String
+  tokenHash String   @unique
+  expiresAt DateTime
+  isRevoked Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("refresh_tokens")
+}
+
+model Device {
+  id                String       @id @default(uuid())
+  organizationId    String
+  userId            String
+  deviceFingerprint String
+  os                String
+  browser           String
+  ipAddress         String
+  isTrusted         Boolean      @default(false)
+  lastSeenAt        DateTime     @default(now())
+
+  organization      Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  user              User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([organizationId, userId])
+  @@map("devices")
+}
+
+model AlertRule {
+  id             String       @id @default(uuid())
+  organizationId String
+  name           String
+  description    String?
+  astJson        Json
+  severity       RiskSeverity
+  isEnabled      Boolean      @default(true)
+  createdBy      String
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+
+  @@index([organizationId, isEnabled])
+  @@map("alert_rules")
+}
+
+model ThreatIntel {
+  id          String   @id @default(uuid())
+  type        String
+  value       String   @unique
+  severity    String   @default("HIGH")
+  source      String   @default("INTERNAL_FEED")
+  createdAt   DateTime @default(now())
+
+  @@index([type, value])
+  @@map("threat_intel")
+}
+
+model Alert {
+  id             String       @id @default(uuid())
+  organizationId String
+  userId         String
+  deviceId       String?
+  riskScore      Float
+  confidence     Float        @default(0.95)
+  severity       RiskSeverity
+  attackCategory String
+  explanation    Json
+  status         AlertStatus  @default(OPEN)
+  assignedToId   String?
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  user           User         @relation(fields: [userId], references: [id])
+  history        AlertHistory[]
+
+  @@index([organizationId, status, severity])
+  @@map("alerts")
+}
+
+model AlertHistory {
+  id        String      @id @default(uuid())
+  alertId   String
+  actorId   String
+  oldStatus AlertStatus
+  newStatus AlertStatus
+  note      String?
+  timestamp DateTime    @default(now())
+
+  alert     Alert       @relation(fields: [alertId], references: [id], onDelete: Cascade)
+
+  @@index([alertId])
+  @@map("alert_histories")
+}
+
+model AuditLog {
+  id             String       @id @default(uuid())
+  organizationId String
+  actorId        String
+  action         String
+  resource       String
+  oldValue       Json?
+  newValue       Json?
+  ipAddress      String
+  userAgent      String
+  timestamp      DateTime     @default(now())
+
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+
+  @@index([organizationId, timestamp(sort: Desc)])
+  @@map("audit_logs")
+}

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberDefense SOC — Hacker & Red-Team Command View</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&family=Outfit:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body id="appBody">
+  <!-- CRT Scanline Overlay for Hacker View -->
+  <div class="crt-scanline"></div>
+
+  <!-- 3D Three.js WebGL Cyber Globe Canvas -->
+  <canvas id="bg3d"></canvas>
+
+  <!-- Hacker Digital Matrix Telemetry Canvas Overlay -->
+  <canvas id="cyberMatrixCanvas"></canvas>
+
+  <div class="app-layout">
+    <!-- Production Top Navbar -->
+    <header class="top-nav glass-panel">
+      <div class="brand">
+        <div class="shield-logo">
+          <span class="logo-icon" id="brandLogoIcon">⚡</span>
+        </div>
+        <div>
+          <div class="brand-header">
+            <h1 class="brand-title" id="mainBrandTitle">CYBERDEFENSE <span class="badge-soc">SOC COMMAND CENTER</span></h1>
+            <span class="system-status-pill"><span class="pulse-dot"></span> THREAT MATRIX ONLINE</span>
+          </div>
+          <p class="brand-subtitle">Real-Time Event Ingestion • Behavioral Anomaly Classifier • Red-Team Threat Matrix</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <!-- Hacker Mode Toggle Button -->
+        <button id="hackerToggleBtn" class="btn btn-hacker-mode">
+          <span class="hacker-icon">💀</span>
+          <span id="hackerToggleText">HACKER VIEW: OFF</span>
+        </button>
+
+        <div class="utc-clock">
+          <span class="clock-icon">🕒</span>
+          <span id="utcTime">16:05:20 UTC</span>
+        </div>
+        <div class="analyst-badge">
+          <span class="user-avatar">💻</span>
+          <span id="analystName">Cyber Analyst</span>
+        </div>
+        <button id="authBtn" class="btn btn-primary-glow">Authenticate SOC</button>
+      </div>
+    </header>
+
+    <!-- Hacker Terminal Red-Team Banner (Shown in Hacker View) -->
+    <section id="hackerBanner" class="panel glass-panel hacker-banner-panel hidden">
+      <div class="hacker-banner-content">
+        <div class="glitch-title" data-text="[RED-TEAM EXPLOIT MATRIX ACTIVE]">[RED-TEAM EXPLOIT MATRIX ACTIVE]</div>
+        <p class="hacker-subtitle">Root Shell Initialized • Live Memory Buffer Inspection • Real-Time Packet Sniffer Listener</p>
+      </div>
+      <div class="hex-dump-box" id="hexDumpBox">
+        <code>00000000  7f 45 4c 46 02 01 01 00  00 00 00 00 00 00 00 00  |.ELF............|</code><br>
+        <code>00000010  02 00 3e 00 01 00 00 00  78 91 04 00 00 00 00 00  |..>.....x.......|</code><br>
+        <code>00000020  40 00 00 00 00 00 00 00  e0 3b 02 00 00 00 00 00  |@........;......|</code>
+      </div>
+    </section>
+
+    <!-- Main Content Grid -->
+    <main class="main-content">
+      <!-- High Contrast Metrics Grid -->
+      <section class="metrics-grid">
+        <div class="metric-card glass-panel tilt-element card-threat">
+          <div class="metric-top">
+            <span class="metric-label">SYSTEM THREAT LEVEL</span>
+            <span class="metric-icon">⚠️</span>
+          </div>
+          <div class="metric-value-container">
+            <span class="metric-value text-red" id="threatLevel">ELEVATED</span>
+          </div>
+          <div class="metric-bar-bg"><div class="metric-bar-fill fill-red" style="width: 65%;"></div></div>
+          <div class="metric-footer">Evaluated by Python ML Engine</div>
+        </div>
+
+        <div class="metric-card glass-panel tilt-element">
+          <div class="metric-top">
+            <span class="metric-label">ACTIVE ALERTS</span>
+            <span class="metric-icon">🚨</span>
+          </div>
+          <div class="metric-value-container">
+            <span class="metric-value text-yellow" id="activeAlerts">1</span>
+          </div>
+          <div class="metric-bar-bg"><div class="metric-bar-fill fill-yellow" style="width: 40%;"></div></div>
+          <div class="metric-footer">Requires Analyst Triage</div>
+        </div>
+
+        <div class="metric-card glass-panel tilt-element">
+          <div class="metric-top">
+            <span class="metric-label">AVG RISK SCORE</span>
+            <span class="metric-icon">📊</span>
+          </div>
+          <div class="metric-value-container">
+            <span class="metric-value text-cyan" id="avgRiskScore">78.5</span>
+            <span class="metric-unit">/ 100</span>
+          </div>
+          <div class="metric-bar-bg"><div class="metric-bar-fill fill-cyan" style="width: 78%;"></div></div>
+          <div class="metric-footer">0.0 (Benign) to 100.0 (Critical)</div>
+        </div>
+
+        <div class="metric-card glass-panel tilt-element">
+          <div class="metric-top">
+            <span class="metric-label">INGESTION LATENCY</span>
+            <span class="metric-icon">⚡</span>
+          </div>
+          <div class="metric-value-container">
+            <span class="metric-value text-green" id="ingestionLatency">&lt; 8ms</span>
+          </div>
+          <div class="metric-bar-bg"><div class="metric-bar-fill fill-green" style="width: 95%;"></div></div>
+          <div class="metric-footer">Async Kafka Ingestion (telemetry.raw)</div>
+        </div>
+      </section>
+
+      <!-- Tactical Attack Simulator Deck -->
+      <section class="panel glass-panel tilt-element simulation-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">⚡ Interactive Hacking & Exploitation Deck</h2>
+            <p class="panel-subtitle">Inject live intrusion vectors into the Apache Kafka streaming pipeline</p>
+          </div>
+          <span class="tag-live-status">LIVE KAFKA INGESTION</span>
+        </div>
+
+        <div class="sim-actions">
+          <div class="action-card card-normal" id="simNormalBtn">
+            <div class="action-header">
+              <span class="action-badge badge-benign">BENIGN BASELINE</span>
+              <span class="action-icon">🟢</span>
+            </div>
+            <h3 class="action-title">Simulate Normal Login</h3>
+            <p class="action-desc">Valid user authentication event with expected IP & fingerprint.</p>
+            <div class="action-footer">
+              <span class="btn-action btn-normal-act">Trigger Pipeline</span>
+            </div>
+          </div>
+
+          <div class="action-card card-warning" id="simBruteBtn">
+            <div class="action-header">
+              <span class="action-badge badge-warning">ANOMALY DETECTED</span>
+              <span class="action-icon">🟡</span>
+            </div>
+            <h3 class="action-title">Simulate Credential Stuffing</h3>
+            <p class="action-desc">6 rapid failed login attempts in 5-min sliding Redis window.</p>
+            <div class="action-footer">
+              <span class="btn-action btn-warning-act">Trigger Attack</span>
+            </div>
+          </div>
+
+          <div class="action-card card-danger" id="simEscalationBtn">
+            <div class="action-header">
+              <span class="action-badge badge-critical">CRITICAL THREAT</span>
+              <span class="action-icon">🔴</span>
+            </div>
+            <h3 class="action-title">Privilege Escalation</h3>
+            <p class="action-desc">Execution of `sudo chmod 777 /etc/shadow` + rare `nmap` binary.</p>
+            <div class="action-footer">
+              <span class="btn-action btn-danger-act">Execute Attack</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Terminal Log Output -->
+        <div class="terminal-box">
+          <div class="terminal-header">
+            <span class="dot red-dot"></span>
+            <span class="dot yellow-dot"></span>
+            <span class="dot green-dot"></span>
+            <span class="term-title" id="terminalTitle">root@hack-console:~#</span>
+          </div>
+          <div id="simLog" class="terminal-body">
+            <span class="term-prompt">root@hack-console:~#</span> Threat Matrix initialized. Listening for packets...
+          </div>
+        </div>
+      </section>
+
+      <!-- Real-Time Alerts Feed -->
+      <section class="panel glass-panel alerts-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">🚨 Real-Time Security Incident Queue</h2>
+            <p class="panel-subtitle">Ranked security alerts evaluated by Python ML & PostgreSQL store</p>
+          </div>
+          <button id="refreshAlertsBtn" class="btn btn-outline-cyan">🔄 Refresh Incidents</button>
+        </div>
+
+        <div class="table-container">
+          <table class="alerts-table">
+            <thead>
+              <tr>
+                <th>INCIDENT ID</th>
+                <th>TARGET USER</th>
+                <th>RISK SCORE</th>
+                <th>SEVERITY</th>
+                <th>ATTACK VECTOR</th>
+                <th>STATUS</th>
+                <th>ACTION</th>
+              </tr>
+            </thead>
+            <tbody id="alertsTableBody">
+              <tr>
+                <td colspan="7" class="empty-state">No active security alerts found. Click an attack card above to simulate an intrusion!</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ML Explainability Drawer Modal -->
+  <div id="explainModal" class="modal-backdrop hidden">
+    <div class="modal-card glass-panel">
+      <div class="modal-header">
+        <div class="modal-title-box">
+          <span class="modal-icon">🧠</span>
+          <div>
+            <h3 class="modal-title">ML Explainability & Feature Attribution</h3>
+            <p class="modal-sub">Model Risk Score Breakdown & Feature Weights</p>
+          </div>
+        </div>
+        <button id="closeModalBtn" class="btn-close">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Dynamic Content -->
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

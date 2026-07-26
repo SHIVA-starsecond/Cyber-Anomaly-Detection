@@ -1,0 +1,3375 @@
+[
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T10:10:23.209515Z",
+    "source_ip": "192.168.60.69",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 904,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-92:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-19T10:25:23.209515Z",
+    "source_ip": "45.33.32.156",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "Password",
+    "session_duration": 432,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-34:AA:BB:CC",
+    "label": "CREDENTIAL_STUFFING"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-19T10:40:23.209515Z",
+    "source_ip": "192.168.56.167",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 399,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-59:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T10:55:23.209515Z",
+    "source_ip": "192.168.5.76",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 258,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-16:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-19T11:10:23.209515Z",
+    "source_ip": "192.168.57.46",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1600,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-62:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-19T11:25:23.209515Z",
+    "source_ip": "192.168.118.163",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 553,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-39:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T11:40:23.209515Z",
+    "source_ip": "192.168.22.127",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1232,
+    "command_sequence": [
+      "chmod 777 /var/data",
+      "chown root:root /app"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-22:AA:BB:CC",
+    "label": "INSIDER_DRIFT"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-19T11:55:23.209515Z",
+    "source_ip": "192.168.57.243",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 840,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Windows-NT-10.0-MAC-FF:EE:DD",
+    "label": "DEVICE_SPOOFING"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T12:10:23.209515Z",
+    "source_ip": "192.168.204.76",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 513,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-52:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T12:25:23.209515Z",
+    "source_ip": "192.168.166.235",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 495,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-64:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T03:15:23.209515Z",
+    "source_ip": "192.168.239.72",
+    "geo_location": "US-West",
+    "resource_accessed": "/export/customer_records_chunk",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1408,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-65:AA:BB:CC",
+    "label": "LOW_AND_SLOW_EXFILTRATION"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T12:55:23.209515Z",
+    "source_ip": "192.168.238.60",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1546,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-77:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T13:10:23.209515Z",
+    "source_ip": "192.168.63.173",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1748,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-31:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-19T13:25:23.209515Z",
+    "source_ip": "192.168.57.107",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1244,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-18:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-19T13:40:23.209515Z",
+    "source_ip": "192.168.92.37",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1280,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-37:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T13:55:23.209515Z",
+    "source_ip": "192.168.8.148",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "Password",
+    "session_duration": 2,
+    "command_sequence": [],
+    "device_fingerprint": "Linux-x86_64-MAC-57:AA:BB:CC",
+    "label": "BRUTE_FORCE"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T14:10:23.209515Z",
+    "source_ip": "192.168.171.31",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 193,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-59:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T14:25:23.209515Z",
+    "source_ip": "192.168.253.10",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 486,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-98:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-19T14:40:23.209515Z",
+    "source_ip": "192.168.8.70",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "Password",
+    "session_duration": 2,
+    "command_sequence": [],
+    "device_fingerprint": "Linux-x86_64-MAC-13:AA:BB:CC",
+    "label": "BRUTE_FORCE"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-19T14:55:23.209515Z",
+    "source_ip": "192.168.179.32",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "Password",
+    "session_duration": 2,
+    "command_sequence": [],
+    "device_fingerprint": "Linux-x86_64-MAC-22:AA:BB:CC",
+    "label": "BRUTE_FORCE"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-19T15:10:23.209515Z",
+    "source_ip": "192.168.176.136",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 276,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-81:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-19T15:25:23.209515Z",
+    "source_ip": "192.168.49.15",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1800,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-18:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T15:40:23.209515Z",
+    "source_ip": "192.168.99.174",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 939,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-79:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-19T15:55:23.209515Z",
+    "source_ip": "192.168.128.188",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1711,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-42:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T16:10:23.209515Z",
+    "source_ip": "192.168.176.237",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 53,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-17:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T16:25:23.209515Z",
+    "source_ip": "192.168.140.32",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1786,
+    "command_sequence": [
+      "chmod 777 /var/data",
+      "chown root:root /app"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-41:AA:BB:CC",
+    "label": "INSIDER_DRIFT"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-19T16:40:23.209515Z",
+    "source_ip": "192.168.62.171",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 623,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-66:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-19T16:55:23.209515Z",
+    "source_ip": "192.168.156.96",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 447,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-61:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T17:10:23.209515Z",
+    "source_ip": "192.168.110.34",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 713,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-31:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T17:25:23.209515Z",
+    "source_ip": "192.168.252.197",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 380,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-21:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T17:40:23.209515Z",
+    "source_ip": "192.168.231.170",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 687,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-57:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T17:55:23.209515Z",
+    "source_ip": "192.168.11.168",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 916,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-41:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T18:10:23.209515Z",
+    "source_ip": "192.168.36.242",
+    "geo_location": "US-East",
+    "resource_accessed": "/admin/internal/database/dump",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 829,
+    "command_sequence": [
+      "sudo su -",
+      "nmap 10.0.0.0/24",
+      "scp /etc/shadow admin@10.0.0.5:/tmp"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-57:AA:BB:CC",
+    "label": "LATERAL_MOVEMENT"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T18:25:23.209515Z",
+    "source_ip": "192.168.195.178",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 597,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-73:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T18:40:23.209515Z",
+    "source_ip": "192.168.233.148",
+    "geo_location": "AP-South-1",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 172,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-57:AA:BB:CC",
+    "label": "IMPOSSIBLE_TRAVEL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-19T18:55:23.209515Z",
+    "source_ip": "192.168.66.132",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 190,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-18:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T19:10:23.209515Z",
+    "source_ip": "192.168.56.92",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 491,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-47:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T19:25:23.209515Z",
+    "source_ip": "192.168.145.81",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1082,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-68:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-19T19:40:23.209515Z",
+    "source_ip": "192.168.40.205",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1655,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-70:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-19T19:55:23.209515Z",
+    "source_ip": "192.168.176.132",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1540,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-97:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-19T20:10:23.209515Z",
+    "source_ip": "192.168.3.124",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1736,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-17:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-19T20:25:23.209515Z",
+    "source_ip": "192.168.15.41",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 825,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-71:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-19T20:40:23.209515Z",
+    "source_ip": "192.168.140.225",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 259,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Windows-NT-10.0-MAC-FF:EE:DD",
+    "label": "DEVICE_SPOOFING"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T20:55:23.209515Z",
+    "source_ip": "45.33.32.156",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "Password",
+    "session_duration": 1677,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-42:AA:BB:CC",
+    "label": "CREDENTIAL_STUFFING"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T21:10:23.209515Z",
+    "source_ip": "192.168.222.252",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 450,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-18:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-19T21:25:23.209515Z",
+    "source_ip": "192.168.108.135",
+    "geo_location": "EU-West",
+    "resource_accessed": "/admin/internal/database/dump",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1315,
+    "command_sequence": [
+      "sudo su -",
+      "nmap 10.0.0.0/24",
+      "scp /etc/shadow admin@10.0.0.5:/tmp"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-70:AA:BB:CC",
+    "label": "LATERAL_MOVEMENT"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-19T21:40:23.209515Z",
+    "source_ip": "192.168.169.65",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 209,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-89:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-19T21:55:23.209515Z",
+    "source_ip": "192.168.167.70",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 860,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-81:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T22:10:23.209515Z",
+    "source_ip": "192.168.107.78",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1145,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-77:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-19T22:25:23.209515Z",
+    "source_ip": "192.168.86.214",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 145,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-31:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-19T22:40:23.209515Z",
+    "source_ip": "192.168.98.35",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 321,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-73:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T22:55:23.209515Z",
+    "source_ip": "192.168.79.7",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 297,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-64:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-19T23:10:23.209515Z",
+    "source_ip": "192.168.1.113",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1217,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-92:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T23:25:23.209515Z",
+    "source_ip": "192.168.152.186",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1070,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-98:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-19T23:40:23.209515Z",
+    "source_ip": "192.168.90.133",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1034,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-57:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-19T23:55:23.209515Z",
+    "source_ip": "192.168.118.177",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 691,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-41:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T00:10:23.209515Z",
+    "source_ip": "192.168.166.176",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 977,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-35:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T00:25:23.209515Z",
+    "source_ip": "192.168.254.208",
+    "geo_location": "AP-South-1",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 671,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-23:AA:BB:CC",
+    "label": "IMPOSSIBLE_TRAVEL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T00:40:23.209515Z",
+    "source_ip": "192.168.239.14",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1241,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-20:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T00:55:23.209515Z",
+    "source_ip": "192.168.96.57",
+    "geo_location": "US-Central",
+    "resource_accessed": "/admin/internal/database/dump",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1480,
+    "command_sequence": [
+      "sudo su -",
+      "nmap 10.0.0.0/24",
+      "scp /etc/shadow admin@10.0.0.5:/tmp"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-79:AA:BB:CC",
+    "label": "LATERAL_MOVEMENT"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T01:10:23.209515Z",
+    "source_ip": "192.168.102.193",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1319,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-77:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T01:25:23.209515Z",
+    "source_ip": "192.168.40.131",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1598,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-83:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T01:40:23.209515Z",
+    "source_ip": "192.168.138.203",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1467,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-48:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T01:55:23.209515Z",
+    "source_ip": "192.168.52.157",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1326,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-69:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T02:10:23.209515Z",
+    "source_ip": "192.168.180.213",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1004,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-15:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T02:25:23.209515Z",
+    "source_ip": "192.168.73.144",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1562,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-15:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T02:40:23.209515Z",
+    "source_ip": "192.168.217.131",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 769,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-63:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T02:55:23.209515Z",
+    "source_ip": "192.168.243.159",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 616,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-73:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T03:10:23.209515Z",
+    "source_ip": "192.168.230.111",
+    "geo_location": "AP-South-1",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1389,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-32:AA:BB:CC",
+    "label": "IMPOSSIBLE_TRAVEL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T03:25:23.209515Z",
+    "source_ip": "192.168.108.223",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 200,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-69:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T03:40:23.209515Z",
+    "source_ip": "192.168.183.167",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 79,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-66:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T03:55:23.209515Z",
+    "source_ip": "192.168.17.172",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 389,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-88:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T04:10:23.209515Z",
+    "source_ip": "192.168.103.101",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 391,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-78:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T04:25:23.209515Z",
+    "source_ip": "192.168.85.129",
+    "geo_location": "AP-South-1",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1078,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-20:AA:BB:CC",
+    "label": "IMPOSSIBLE_TRAVEL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T04:40:23.209515Z",
+    "source_ip": "192.168.57.223",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1564,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-76:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T04:55:23.209515Z",
+    "source_ip": "192.168.8.2",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 324,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-53:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T05:10:23.209515Z",
+    "source_ip": "45.33.32.156",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "Password",
+    "session_duration": 1147,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-76:AA:BB:CC",
+    "label": "CREDENTIAL_STUFFING"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T05:25:23.209515Z",
+    "source_ip": "192.168.140.208",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1622,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-43:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T05:40:23.209515Z",
+    "source_ip": "192.168.210.182",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1410,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-66:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T05:55:23.209515Z",
+    "source_ip": "192.168.113.165",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 721,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-24:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T06:10:23.209515Z",
+    "source_ip": "192.168.95.108",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1214,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-45:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T06:25:23.209515Z",
+    "source_ip": "192.168.27.127",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 517,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-87:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T06:40:23.209515Z",
+    "source_ip": "192.168.166.35",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1125,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-70:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T06:55:23.209515Z",
+    "source_ip": "192.168.174.30",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "Password",
+    "session_duration": 2,
+    "command_sequence": [],
+    "device_fingerprint": "Linux-x86_64-MAC-59:AA:BB:CC",
+    "label": "BRUTE_FORCE"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T07:10:23.209515Z",
+    "source_ip": "192.168.15.92",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1547,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-12:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T07:25:23.209515Z",
+    "source_ip": "45.33.32.156",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "Password",
+    "session_duration": 1154,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-91:AA:BB:CC",
+    "label": "CREDENTIAL_STUFFING"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T07:40:23.209515Z",
+    "source_ip": "192.168.238.196",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1641,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-47:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T07:55:23.209515Z",
+    "source_ip": "192.168.121.114",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 665,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-13:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T08:10:23.209515Z",
+    "source_ip": "192.168.17.69",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1413,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-47:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T08:25:23.209515Z",
+    "source_ip": "192.168.182.119",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 30,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-79:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T08:40:23.209515Z",
+    "source_ip": "192.168.93.134",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 556,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-73:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T08:55:23.209515Z",
+    "source_ip": "192.168.58.16",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 431,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-39:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T09:10:23.209515Z",
+    "source_ip": "192.168.36.59",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1370,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-48:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T09:25:23.209515Z",
+    "source_ip": "192.168.205.72",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1278,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-76:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T09:40:23.209515Z",
+    "source_ip": "192.168.179.182",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 96,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-88:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T09:55:23.209515Z",
+    "source_ip": "192.168.77.165",
+    "geo_location": "US-East",
+    "resource_accessed": "/admin/internal/database/dump",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1787,
+    "command_sequence": [
+      "sudo su -",
+      "nmap 10.0.0.0/24",
+      "scp /etc/shadow admin@10.0.0.5:/tmp"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-75:AA:BB:CC",
+    "label": "LATERAL_MOVEMENT"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T10:10:23.209515Z",
+    "source_ip": "192.168.41.246",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1797,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-96:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T10:25:23.209515Z",
+    "source_ip": "192.168.122.77",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1109,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-96:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T10:40:23.209515Z",
+    "source_ip": "192.168.217.200",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1423,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-92:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T10:55:23.209515Z",
+    "source_ip": "192.168.80.83",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1101,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-33:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T11:10:23.209515Z",
+    "source_ip": "192.168.229.183",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 691,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-20:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T11:25:23.209515Z",
+    "source_ip": "192.168.163.61",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 287,
+    "command_sequence": [
+      "chmod 777 /var/data",
+      "chown root:root /app"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-61:AA:BB:CC",
+    "label": "INSIDER_DRIFT"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T11:40:23.209515Z",
+    "source_ip": "192.168.96.81",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1666,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-52:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T11:55:23.209515Z",
+    "source_ip": "192.168.106.198",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 942,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-12:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T12:10:23.209515Z",
+    "source_ip": "192.168.25.152",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1733,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-44:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T12:25:23.209515Z",
+    "source_ip": "192.168.133.50",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1419,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-96:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T12:40:23.209515Z",
+    "source_ip": "192.168.34.11",
+    "geo_location": "US-Central",
+    "resource_accessed": "/admin/internal/database/dump",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 251,
+    "command_sequence": [
+      "sudo su -",
+      "nmap 10.0.0.0/24",
+      "scp /etc/shadow admin@10.0.0.5:/tmp"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-70:AA:BB:CC",
+    "label": "LATERAL_MOVEMENT"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T12:55:23.209515Z",
+    "source_ip": "192.168.180.18",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 800,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-96:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T13:10:23.209515Z",
+    "source_ip": "192.168.134.28",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1607,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-62:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T13:25:23.209515Z",
+    "source_ip": "192.168.111.14",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 989,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-36:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T13:40:23.209515Z",
+    "source_ip": "192.168.29.238",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 743,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-14:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T13:55:23.209515Z",
+    "source_ip": "192.168.34.156",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1296,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Windows-NT-10.0-MAC-FF:EE:DD",
+    "label": "DEVICE_SPOOFING"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T14:10:23.209515Z",
+    "source_ip": "192.168.239.26",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 842,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-91:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T14:25:23.209515Z",
+    "source_ip": "192.168.210.247",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1296,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-35:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T14:40:23.209515Z",
+    "source_ip": "192.168.138.36",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 145,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-64:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T14:55:23.209515Z",
+    "source_ip": "192.168.181.5",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 920,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-12:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T15:10:23.209515Z",
+    "source_ip": "192.168.18.127",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 580,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-40:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T15:25:23.209515Z",
+    "source_ip": "192.168.79.133",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 254,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-94:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T15:40:23.209515Z",
+    "source_ip": "192.168.106.25",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 393,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-86:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T15:55:23.209515Z",
+    "source_ip": "192.168.102.163",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1290,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-97:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T16:10:23.209515Z",
+    "source_ip": "192.168.253.33",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 165,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-48:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T16:25:23.209515Z",
+    "source_ip": "192.168.207.97",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1081,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-68:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T16:40:23.209515Z",
+    "source_ip": "192.168.187.179",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 982,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-80:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T16:55:23.209515Z",
+    "source_ip": "192.168.46.133",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "Password",
+    "session_duration": 2,
+    "command_sequence": [],
+    "device_fingerprint": "Linux-x86_64-MAC-23:AA:BB:CC",
+    "label": "BRUTE_FORCE"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T17:10:23.209515Z",
+    "source_ip": "192.168.111.177",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 190,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-27:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T17:25:23.209515Z",
+    "source_ip": "192.168.118.129",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 132,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-84:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T17:40:23.209515Z",
+    "source_ip": "192.168.123.53",
+    "geo_location": "US-East",
+    "resource_accessed": "/admin/internal/database/dump",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 446,
+    "command_sequence": [
+      "sudo su -",
+      "nmap 10.0.0.0/24",
+      "scp /etc/shadow admin@10.0.0.5:/tmp"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-78:AA:BB:CC",
+    "label": "LATERAL_MOVEMENT"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T17:55:23.209515Z",
+    "source_ip": "192.168.171.154",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 480,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-69:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T18:10:23.209515Z",
+    "source_ip": "192.168.139.166",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1417,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-11:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T18:25:23.209515Z",
+    "source_ip": "192.168.21.130",
+    "geo_location": "EU-West",
+    "resource_accessed": "/admin/internal/database/dump",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1513,
+    "command_sequence": [
+      "sudo su -",
+      "nmap 10.0.0.0/24",
+      "scp /etc/shadow admin@10.0.0.5:/tmp"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-90:AA:BB:CC",
+    "label": "LATERAL_MOVEMENT"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T18:40:23.209515Z",
+    "source_ip": "192.168.156.151",
+    "geo_location": "US-Central",
+    "resource_accessed": "/admin/internal/database/dump",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1344,
+    "command_sequence": [
+      "sudo su -",
+      "nmap 10.0.0.0/24",
+      "scp /etc/shadow admin@10.0.0.5:/tmp"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-33:AA:BB:CC",
+    "label": "LATERAL_MOVEMENT"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T18:55:23.209515Z",
+    "source_ip": "192.168.231.88",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 198,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-95:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T19:10:23.209515Z",
+    "source_ip": "192.168.79.116",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1137,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-58:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T19:25:23.209515Z",
+    "source_ip": "192.168.136.169",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1407,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-39:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T19:40:23.209515Z",
+    "source_ip": "192.168.244.187",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1215,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-13:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T19:55:23.209515Z",
+    "source_ip": "192.168.184.94",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1602,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Windows-NT-10.0-MAC-FF:EE:DD",
+    "label": "DEVICE_SPOOFING"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T20:10:23.209515Z",
+    "source_ip": "192.168.27.231",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1556,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-25:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T20:25:23.209515Z",
+    "source_ip": "192.168.126.39",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1465,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-64:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T20:40:23.209515Z",
+    "source_ip": "192.168.40.240",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 293,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-52:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T20:55:23.209515Z",
+    "source_ip": "192.168.56.204",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1261,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-27:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T21:10:23.209515Z",
+    "source_ip": "192.168.224.10",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 255,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-14:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T21:25:23.209515Z",
+    "source_ip": "192.168.177.119",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1248,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-35:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T21:40:23.209515Z",
+    "source_ip": "192.168.239.17",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 103,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-77:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T21:55:23.209515Z",
+    "source_ip": "192.168.252.64",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 877,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-44:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T22:10:23.209515Z",
+    "source_ip": "192.168.83.42",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 324,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-62:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T22:25:23.209515Z",
+    "source_ip": "192.168.59.201",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 732,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-43:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T22:40:23.209515Z",
+    "source_ip": "192.168.204.225",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 84,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-58:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T22:55:23.209515Z",
+    "source_ip": "192.168.167.227",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1345,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-68:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-20T23:10:23.209515Z",
+    "source_ip": "192.168.154.54",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 800,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-94:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T23:25:23.209515Z",
+    "source_ip": "192.168.109.83",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1542,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-58:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-20T23:40:23.209515Z",
+    "source_ip": "192.168.7.19",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 979,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-46:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-20T23:55:23.209515Z",
+    "source_ip": "192.168.198.135",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 131,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-65:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-21T00:10:23.209515Z",
+    "source_ip": "192.168.71.193",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1061,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-93:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T00:25:23.209515Z",
+    "source_ip": "192.168.243.120",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1211,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-67:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-21T00:40:23.209515Z",
+    "source_ip": "192.168.26.98",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1339,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-43:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-21T00:55:23.209515Z",
+    "source_ip": "45.33.32.156",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "Password",
+    "session_duration": 1027,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-29:AA:BB:CC",
+    "label": "CREDENTIAL_STUFFING"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-21T01:10:23.209515Z",
+    "source_ip": "192.168.231.14",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 141,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-60:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T01:25:23.209515Z",
+    "source_ip": "192.168.11.107",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1730,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-65:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-21T01:40:23.209515Z",
+    "source_ip": "192.168.64.9",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 986,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-25:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T01:55:23.209515Z",
+    "source_ip": "192.168.242.177",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 728,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-65:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-21T02:10:23.209515Z",
+    "source_ip": "192.168.177.250",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 572,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-45:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-21T02:25:23.209515Z",
+    "source_ip": "192.168.191.241",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 968,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-21:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-21T02:40:23.209515Z",
+    "source_ip": "192.168.182.185",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 761,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-90:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-21T02:55:23.209515Z",
+    "source_ip": "192.168.133.245",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1521,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-96:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T03:10:23.209515Z",
+    "source_ip": "192.168.159.92",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1518,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-51:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-21T03:25:23.209515Z",
+    "source_ip": "192.168.241.18",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 459,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-86:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T03:40:23.209515Z",
+    "source_ip": "192.168.232.236",
+    "geo_location": "AP-South-1",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1566,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-19:AA:BB:CC",
+    "label": "IMPOSSIBLE_TRAVEL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T03:55:23.209515Z",
+    "source_ip": "192.168.175.21",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 660,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-18:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-21T04:10:23.209515Z",
+    "source_ip": "192.168.228.162",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 870,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-59:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-21T04:25:23.209515Z",
+    "source_ip": "192.168.144.144",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 436,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-36:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T04:40:23.209515Z",
+    "source_ip": "192.168.4.203",
+    "geo_location": "US-West",
+    "resource_accessed": "/admin/internal/database/dump",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1473,
+    "command_sequence": [
+      "sudo su -",
+      "nmap 10.0.0.0/24",
+      "scp /etc/shadow admin@10.0.0.5:/tmp"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-19:AA:BB:CC",
+    "label": "LATERAL_MOVEMENT"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T04:55:23.209515Z",
+    "source_ip": "192.168.147.234",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1268,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-43:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-21T03:15:23.209515Z",
+    "source_ip": "192.168.72.240",
+    "geo_location": "US-Central",
+    "resource_accessed": "/export/customer_records_chunk",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1735,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-72:AA:BB:CC",
+    "label": "LOW_AND_SLOW_EXFILTRATION"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T05:25:23.209515Z",
+    "source_ip": "192.168.91.96",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 367,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-60:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T05:40:23.209515Z",
+    "source_ip": "192.168.130.192",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1350,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-78:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T05:55:23.209515Z",
+    "source_ip": "192.168.56.169",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1421,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-59:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T06:10:23.209515Z",
+    "source_ip": "192.168.154.245",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 684,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-54:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T06:25:23.209515Z",
+    "source_ip": "192.168.23.63",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 686,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-10:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-21T06:40:23.209515Z",
+    "source_ip": "192.168.7.154",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1078,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-25:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-21T06:55:23.209515Z",
+    "source_ip": "192.168.105.12",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1063,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Windows-NT-10.0-MAC-FF:EE:DD",
+    "label": "DEVICE_SPOOFING"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-21T07:10:23.209515Z",
+    "source_ip": "192.168.105.207",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 352,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-17:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-21T07:25:23.209515Z",
+    "source_ip": "192.168.166.22",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1512,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-55:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T07:40:23.209515Z",
+    "source_ip": "192.168.176.119",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1524,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-69:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T07:55:23.209515Z",
+    "source_ip": "192.168.11.187",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1199,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-40:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-21T08:10:23.209515Z",
+    "source_ip": "192.168.221.37",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1537,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-91:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-21T08:25:23.209515Z",
+    "source_ip": "192.168.171.41",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 324,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-43:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-21T08:40:23.209515Z",
+    "source_ip": "192.168.133.21",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 591,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-90:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-21T08:55:23.209515Z",
+    "source_ip": "192.168.218.82",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1711,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-57:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T09:10:23.209515Z",
+    "source_ip": "192.168.176.230",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 304,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Windows-NT-10.0-MAC-FF:EE:DD",
+    "label": "DEVICE_SPOOFING"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-21T09:25:23.209515Z",
+    "source_ip": "192.168.158.251",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 465,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-39:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T09:40:23.209515Z",
+    "source_ip": "192.168.17.140",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 358,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-75:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-21T09:55:23.209515Z",
+    "source_ip": "192.168.176.155",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1193,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Windows-NT-10.0-MAC-FF:EE:DD",
+    "label": "DEVICE_SPOOFING"
+  },
+  {
+    "entity_id": "edge-iot-factory-01",
+    "entity_type": "edge_device",
+    "timestamp": "2026-07-21T10:10:23.209515Z",
+    "source_ip": "192.168.255.145",
+    "geo_location": "EU-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "Password",
+    "session_duration": 2,
+    "command_sequence": [],
+    "device_fingerprint": "Linux-x86_64-MAC-62:AA:BB:CC",
+    "label": "BRUTE_FORCE"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-21T10:25:23.209515Z",
+    "source_ip": "192.168.129.10",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1082,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-59:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T10:40:23.209515Z",
+    "source_ip": "192.168.221.171",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1427,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-10:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-21T10:55:23.209515Z",
+    "source_ip": "45.33.32.156",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "Password",
+    "session_duration": 806,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-63:AA:BB:CC",
+    "label": "CREDENTIAL_STUFFING"
+  },
+  {
+    "entity_id": "usr-8001",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T11:10:23.209515Z",
+    "source_ip": "192.168.72.119",
+    "geo_location": "US-East",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 1480,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-93:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "svc-order-proc",
+    "entity_type": "service_account",
+    "timestamp": "2026-07-21T11:25:23.209515Z",
+    "source_ip": "192.168.48.166",
+    "geo_location": "US-Central",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 815,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-49:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T11:40:23.209515Z",
+    "source_ip": "192.168.22.76",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 791,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-90:AA:BB:CC",
+    "label": "NORMAL"
+  },
+  {
+    "entity_id": "usr-8002",
+    "entity_type": "user",
+    "timestamp": "2026-07-21T11:55:23.209515Z",
+    "source_ip": "192.168.91.172",
+    "geo_location": "US-West",
+    "resource_accessed": "/api/v1/data/read",
+    "auth_method": "OAuth2_JWT",
+    "session_duration": 571,
+    "command_sequence": [
+      "ls",
+      "cd /app",
+      "cat config.json"
+    ],
+    "device_fingerprint": "Linux-x86_64-MAC-46:AA:BB:CC",
+    "label": "NORMAL"
+  }
+]
